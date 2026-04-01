@@ -1,18 +1,12 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
-import ItunesSearch from './components/itunesSearch.jsx'
+import "./App.css";
+import ItunesSearch from "./components/itunesSearch.jsx";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <ItunesSearch/>
-    </>
-  )
+    <main className="app-shell">
+      <ItunesSearch />
+    </main>
+  );
 }
 
-export default App
+export default App;
